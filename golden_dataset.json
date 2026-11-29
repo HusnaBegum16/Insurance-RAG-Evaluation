@@ -1,0 +1,105 @@
+
+[
+    {
+        "question": "What is IRDAI's vision for the insurance sector by 2047?",
+        "reference_answer": "IRDAI aims to achieve Insurance for All by 2047, ensuring every citizen has appropriate life, health and property insurance coverage, every enterprise has suitable insurance solutions, and making the Indian insurance sector globally attractive.",
+        "relevant_chunk_ids": [
+            "chunk_0001_000001"
+        ],
+        "reference_contexts": [
+            "IRDAI has committed to enable Insurance for All by 2047, where every citizen has appropriate life, health and property insurance cover and every enterprise is supported by appropriate insurance solutions. It also aims to make the Indian insurance sector globally attractive."
+        ]
+    },
+    {
+        "question": "What are the three main pillars of the insurance ecosystem identified by IRDAI?",
+        "reference_answer": "The three pillars are insurance customers or policyholders, insurance providers or insurers, and insurance distributors or intermediaries. IRDAI aims to strengthen these pillars through suitable products, grievance redressal, ease of doing business, innovation, competition and technology.",
+        "relevant_chunk_ids": [
+            "chunk_0001_000002"
+        ],
+        "reference_contexts": [
+            "The focus of IRDAI is to strengthen the three pillars of the entire insurance ecosystem viz. insurance customers (policyholders), insurance providers (insurers) and insurance distributers (intermediaries)."
+        ]
+    },
+    {
+        "question": "What changes were introduced regarding Private Equity investments and promoters in Indian insurance companies?",
+        "reference_answer": "Investment through a Special Purpose Vehicle was made optional for Private Equity funds, allowing direct investment in insurance companies. Subsidiary companies were also allowed to become promoters subject to conditions. A single investor can invest up to 25% of paid-up capital and all investors collectively up to 50% as investors. Promoters may dilute their stake up to 26%, subject to a satisfactory five-year solvency record and the insurer being listed.",
+        "relevant_chunk_ids": [
+            "chunk_0002_000004"
+        ],
+        "reference_contexts": [
+            "Investment through Special Purpose Vehicle (SPV) has been made optional for Private Equity (PE) Funds enabling them to directly invest in insurance companies. Now, subsidiary companies are also allowed to be promoters. Investment up to 25% of paid-up capital by a single investor and 50% for all investors collectively will be treated as investor investment. Promoters can dilute their stake up to 26%, subject to satisfactory solvency record for the preceding five years and the insurer being a listed entity."
+        ]
+    },
+    {
+        "question": "How many insurers can Corporate Agents and Insurance Marketing Firms tie up with under the revised regulations?",
+        "reference_answer": "Corporate Agents can tie up with up to 9 insurers, increased from 3. Insurance Marketing Firms can tie up with up to 6 insurers, increased from 2, in each line of business: life, general and health insurance.",
+        "relevant_chunk_ids": [
+            "chunk_0002_000005"
+        ],
+        "reference_contexts": [
+            "Now, a CA can tie up with 9 insurers (earlier 3 insurers) and IMF can tie up with 6 insurers (earlier 2 insurers) in each line of business of life, general and health for distribution of their insurance products."
+        ]
+    },
+    {
+        "question": "What is the purpose of the IRDAI regulatory sandbox, and what changes were made to its framework?",
+        "reference_answer": "The regulatory sandbox provides a controlled testing environment for companies to experiment with innovative insurance products and technologies. The experimentation period was increased from 6 months to up to 36 months. Approvals changed from a batch-wise approach to continuous approvals, and a provision for reviewing rejected applications was introduced.",
+        "relevant_chunk_ids": [
+            "chunk_0002_000006"
+        ],
+        "reference_contexts": [
+            "The Regulatory sandbox is a framework which provides a testing environment to the companies to enable them to test their innovative products, technologies, etc., in a controlled regulatory setting. The experimentation period was increased from 6 months to up to 36 months, with continuous approvals instead of batch-wise clearances. A provision for review of rejected applications was also introduced."
+        ]
+    },
+    {
+        "question": "What changes did IRDAI introduce for raising subordinated debt and preference shares?",
+        "reference_answer": "The requirement for prior IRDAI approval to raise subordinated debt or preference shares was removed. The threshold limits were increased from 25% to 50% of paid-up capital and premium, subject to 50% of the company's net worth. Board oversight provisions were also introduced.",
+        "relevant_chunk_ids": [
+            "chunk_0002_000007"
+        ],
+        "reference_contexts": [
+            "In order to facilitate ease of raising other forms of capital viz., subordinated debt and/or preference shares, the requirement of prior approval from IRDAI is dispensed with. The threshold limits increased from 25% to 50% of paid-up capital and premium, subject to 50% of Net worth of company. Amendments have been introduced for Board's Oversight."
+        ]
+    },
+    {
+        "question": "What changes were made to the solvency norms for general insurers regarding government premium dues and crop insurance?",
+        "reference_answer": "The period for considering State and Central Government premium dues in calculating solvency was increased from 180 days to 365 days. The solvency factor for crop insurance was reduced from 0.70 to 0.50, releasing approximately Rs. 1,460 crore in capital requirements for insurers.",
+        "relevant_chunk_ids": [
+            "chunk_0003_000009"
+        ],
+        "reference_contexts": [
+            "The period for considering State/Central Government premium dues for calculation of solvency position has been increased from 180 days to 365 days. The solvency factors related to crop insurance are also reduced to 0.50 from 0.70, releasing capital requirements by around Rs. 1460 crore."
+        ]
+    },
+    {
+        "question": "Which insurance companies received approval or in-principle approval for listing on stock exchanges?",
+        "reference_answer": "Go Digit General Insurance Company received final approval for listing, while IndiaFirst Life Insurance Company Limited received in-principle approval for listing.",
+        "relevant_chunk_ids": [
+            "chunk_0003_000010"
+        ],
+        "reference_contexts": [
+            "IRDAI has given final approval to Go-digit General Insurance Company for listing. Also, in-principle approval to IndiaFirst Life Insurance Company Limited has also been provided for listing."
+        ]
+    },
+    {
+        "question": "What decision did IRDAI make regarding the registration of Kshema General Insurance Company?",
+        "reference_answer": "IRDAI approved the registration of Kshema General Insurance Company Limited, enabling it to start operations. At that time, 19 other applications were in the pipeline at various stages, with one expected to be approved in the next meeting.",
+        "relevant_chunk_ids": [
+            "chunk_0004_000011"
+        ],
+        "reference_contexts": [
+            "Registration of Kshema General Insurance Co. Ltd has also been approved in this meeting and the company will soon start its operations. Also, 19 applications are in pipeline at various stages, out of which one is expected to be approved in the next meeting."
+        ]
+    },
+    {
+        "question": "What changes were proposed in the Expenses of Management and Commission Regulations?",
+        "reference_answer": "For general and health insurance, various segmental expense caps were proposed to be replaced with a single overall limit. For life insurance, certain segmental expense limits were proposed to be increased with overall monitoring at company level. The proposed commission changes removed specified maximum commission limits and linked commissions to the overall expense of management limit.",
+        "relevant_chunk_ids": [
+            "chunk_0004_000012",
+            "chunk_0004_000013"
+        ],
+        "reference_contexts": [
+            "For expenses of management, various segmental caps are proposed to be replaced with a single overall limit in general and health insurance. For life insurance, segmental limits of expenses for certain segments are proposed to be enhanced, with overall regulatory monitoring at the company level.",
+            "For commissions, the maximum limits as specified in the current regulations are proposed to be removed with commissions being linked to the overall limit of expense of management."
+        ]
+    }
+]
